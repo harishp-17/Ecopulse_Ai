@@ -1,1 +1,0 @@
-# Ecopulse_Ai
