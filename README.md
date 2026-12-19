@@ -155,12 +155,6 @@ Supports UN Sustainable Development Goals **7** (Affordable & Clean Energy), **9
 - Manufacturing-specific energy and carbon modules are planned work, not yet complete.
 - Decision-support only: recommendations need review by qualified plant staff.
 
-## 🙏 Acknowledgements
-
-Built on the open-source **EcoPulse AI** platform by Nikhil Chary Sriramoju ([Nikhil-creat](https://github.com/Nikhil-creat)). Forecasting, agent pipeline, RAG chat and dashboard originate from that codebase and are being adapted here for manufacturing.
-
-Industry energy and emission statistics: IEA, *Energy Efficiency 2025* and *Greenhouse Gas Emissions from Energy* (2024 data).
-
 ## 📄 License
 
 Add a LICENSE file that matches the licence of the upstream project before publishing.
